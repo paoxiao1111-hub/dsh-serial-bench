@@ -1,0 +1,17 @@
+{
+  "id": "esp32",
+  "name": "ESP32 DevKit (UART0 console)",
+  "mcu": "ESP32",
+  "uart": [
+    {
+      "id": "UART0",
+      "role": "console / boot log",
+      "tx": "GPIO1",
+      "rx": "GPIO3",
+      "baud": 115200,
+      "notes": "Default ESP32 UART0 pins. Change this to match your board."
+    }
+  ],
+  "commands": [],
+  "notes": "Generic example profile only. Create your own board profile from the panel settings; keep private pins, firmware paths and measurements out of this repository."
+}

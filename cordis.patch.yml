@@ -1,0 +1,7 @@
+# dsh-serial-bench bundle patch
+#
+# One `insert` row: the profile boot mounts the plugin after the official
+# bundles. No profile file edits are needed.
+- insert:
+    - id: dsh-serial-bench
+      name: 'dsh-serial-bench'

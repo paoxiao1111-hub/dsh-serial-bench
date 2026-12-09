@@ -1,0 +1,63 @@
+{
+  "name": "dsh-serial-bench",
+  "version": "0.7.3",
+  "description": "AI-native serial workbench for DeepSeek Harness: one shared serial port, an execution rail for agent actions, context-aware tools, emergency stop, and a dockable debug panel.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "profiles",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "serial",
+    "serialport",
+    "uart",
+    "embedded",
+    "esp32",
+    "stm32",
+    "ai-agent",
+    "hardware-debugging"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paoxiao1111-hub/dsh-serial-bench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/paoxiao1111-hub/dsh-serial-bench/issues"
+  },
+  "homepage": "https://github.com/paoxiao1111-hub/dsh-serial-bench#readme",
+  "dependencies": {
+    "serialport": "^13.0.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest a capability for Serial Bench
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you solving?
+      description: Describe the debugging workflow, not just the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Agent tools / context
+        - Execution rail / visualization
+        - Terminal / shortcuts
+        - Board profile
+        - Safety / permissions
+        - Installation / packaging

@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in Serial Bench does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Serial bugs are hard to reproduce without context — please include the panel's execution rail and the raw reply.
+  - type: input
+    id: dsh
+    attributes:
+      label: DSH version
+      placeholder: 0.2.2-rc.5
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and adapter
+      placeholder: Windows 11, CH340 / CP2102 / native USB
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open COM3 at 115200
+        2. Ask the agent to run ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Execution rail / raw output
+      description: Paste the execution-rail card text and the device reply, not just a description.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I disabled `allowRemote` (default) while testing
+        - label: I am on the latest release

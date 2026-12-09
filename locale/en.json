@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Serial Bench",
+    "description": "AI-native serial workbench: one serial port shared by the human and the agent, an execution rail for every agent action, emergency stop, device context, command discovery, and a dockable debug panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}
