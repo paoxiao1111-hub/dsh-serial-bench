@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows Keep a Changelog and the project uses semantic versioning.
 
+## [0.7.4] - 2026-12-10
+
+### Fixed
+- Command discovery retries after the first RX frame, covering boards that are still booting (or in the bootloader) when the port opens.
+- Slashes inside argument placeholders (e.g. `cms <cm/s>`) no longer produce bogus commands like `s`.
+
 ## [0.7.3] - 2026-12-09
 
 ### Changed

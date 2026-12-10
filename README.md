@@ -39,7 +39,7 @@ Requirements: DSH Desktop/Web **0.2.2-rc.5** tested, Node ≥ 20, a serial drive
 
 ### DSH Desktop
 
-1. Download `dsh-serial-bench-0.7.3.tgz` from [Releases](https://github.com/paoxiao1111-hub/dsh-serial-bench/releases).
+1. Download `dsh-serial-bench-0.7.4.tgz` from [Releases](https://github.com/paoxiao1111-hub/dsh-serial-bench/releases).
 2. Open **Settings → Plugins → Add plugin** and choose the tarball.
    The Desktop profile is owned by the Electron app; `dsh plugin --profile desktop ...` refuses to modify it.
 3. If the installer reports blocked build scripts, allow `@serialport/bindings-cpp` once (the binary is prebuilt; the script is a fallback).
@@ -48,7 +48,7 @@ Requirements: DSH Desktop/Web **0.2.2-rc.5** tested, Node ≥ 20, a serial drive
 ### dsh CLI profiles (web or custom)
 
 ```powershell
-dsh plugin --profile <name> add "file:C:\path\to\dsh-serial-bench-0.7.3.tgz"
+dsh plugin --profile <name> add "file:C:\path\to\dsh-serial-bench-0.7.4.tgz"
 dsh plugin --profile <name> approve-builds
 ```
 
