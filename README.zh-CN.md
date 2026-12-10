@@ -30,7 +30,7 @@ Serial Bench 把串口收进 **DSH 宿主进程**：人类面板和 AI 的 `seri
 
 ### DSH 桌面端
 
-1. 从 [Releases](https://github.com/paoxiao1111-hub/dsh-serial-bench/releases) 下载 `dsh-serial-bench-0.7.4.tgz`；
+1. 从 [Releases](https://github.com/paoxiao1111-hub/dsh-serial-bench/releases) 下载 `dsh-serial-bench-0.7.5.tgz`；
 2. 打开 **设置 → 插件 → 添加插件**，选择这个 tgz。
    桌面端的 profile 由 Electron 独占管理，`dsh plugin --profile desktop ...` 会被拒绝；
 3. 如果安装器提示构建脚本被拦截，放行一次 `@serialport/bindings-cpp`（它自带预编译二进制，脚本只是兜底）；
@@ -39,7 +39,7 @@ Serial Bench 把串口收进 **DSH 宿主进程**：人类面板和 AI 的 `seri
 ### dsh CLI（网页版/自定义 profile）
 
 ```powershell
-dsh plugin --profile <name> add "file:C:\path\to\dsh-serial-bench-0.7.4.tgz"
+dsh plugin --profile <name> add "file:C:\path\to\dsh-serial-bench-0.7.5.tgz"
 dsh plugin --profile <name> approve-builds
 ```
 

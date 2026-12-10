@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. The format follows Keep a Changelog and the project uses semantic versioning.
 
+## [0.7.5] - 2026-12-10
+
+### Fixed
+- The motion guard now clears as soon as the firmware reports movement completion (`OK fwd/rev/run/stop`, `HOME reached`, `STOP ...`), so `pos` / `status` / the next command are no longer rejected after a short move.
+
 ## [0.7.4] - 2026-12-10
 
 ### Fixed

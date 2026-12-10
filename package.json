@@ -1,6 +1,6 @@
 {
   "name": "dsh-serial-bench",
-  "version": "0.7.4",
+  "version": "0.7.5",
   "description": "AI-native serial workbench for DeepSeek Harness: one shared serial port, an execution rail for agent actions, context-aware tools, emergency stop, and a dockable debug panel.",
   "type": "module",
   "main": "lib/index.js",

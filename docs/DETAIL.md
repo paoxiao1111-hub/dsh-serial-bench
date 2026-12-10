@@ -27,7 +27,7 @@ AI 的每次发送、等待、断言都进入**执行轨**，人类手动操作�
 
 **DSH 桌面端**：
 
-1. 从 Releases 下载 `dsh-serial-bench-0.7.4.tgz`；
+1. 从 Releases 下载 `dsh-serial-bench-0.7.5.tgz`；
 2. **设置 → 插件 → 添加插件**，选择 tgz（桌面 profile 由 Electron 管理，`dsh plugin --profile desktop` 会被拒绝）；
 3. 若提示构建脚本被拦截，放行 `@serialport/bindings-cpp`；
 4. 重启 DSH 并刷新页面。
@@ -35,7 +35,7 @@ AI 的每次发送、等待、断言都进入**执行轨**，人类手动操作�
 **dsh CLI（网页版/自定义 profile）**：
 
 ```powershell
-dsh plugin --profile <name> add "file:C:\path\to\dsh-serial-bench-0.7.4.tgz"
+dsh plugin --profile <name> add "file:C:\path\to\dsh-serial-bench-0.7.5.tgz"
 dsh plugin --profile <name> approve-builds
 ```
 
